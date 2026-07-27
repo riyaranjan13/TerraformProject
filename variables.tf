@@ -31,7 +31,7 @@ variable "vpc_cidr" {
 variable "instance_type" {
   description = "EC2 instance type used by the Auto Scaling group."
   type        = string
-  default     = "t3.micro"
+  default     = "t2.micro"
 }
 
 variable "desired_capacity" {
