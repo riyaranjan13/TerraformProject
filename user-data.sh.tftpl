@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euxo pipefail
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -y
+apt-get install -y nginx
+cat > /var/www/html/index.html <<HTML
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${project_name}</title>
+<style>body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;display:grid;place-items:center;min-height:100vh;margin:0}.card{background:#1e293b;padding:3rem;border-radius:1rem;text-align:center;box-shadow:0 20px 50px #020617}h1{color:#38bdf8}</style></head>
+<body><main class="card"><h1>${project_name}</h1><p>Environment: ${environment}</p><p>Deployed on AWS with Terraform, ALB and Auto Scaling.</p></main></body>
+</html>
+HTML
+systemctl enable --now nginx

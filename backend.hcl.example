@@ -1,0 +1,7 @@
+# First create an S3 bucket and DynamoDB table, then replace these values.
+bucket         = "YOUR-UNIQUE-TERRAFORM-STATE-BUCKET"
+key            = "resume-webapp/dev/terraform.tfstate"
+region         = "ap-south-1"
+encrypt        = true
+dynamodb_table = "terraform-state-locks"
+

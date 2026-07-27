@@ -1,0 +1,5 @@
+# Rename this file to backend.tf after creating the state bucket and lock table.
+terraform {
+  backend "s3" {}
+}
+
