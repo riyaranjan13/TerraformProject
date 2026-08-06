@@ -1,6 +1,6 @@
 # Highly Available AWS Web Application with Terraform
 
-A resume-ready Infrastructure as Code project that deploys a small web application on AWS using Terraform. The design places an internet-facing Application Load Balancer in public subnets and EC2 web servers in private subnets across two Availability Zones.
+**AWS Infrastructure Automation with Terraform** — Designed and provisioned a highly available AWS web application across two Availability Zones using reusable Terraform configuration. Implemented VPC networking, public/private subnets, ALB health checks, EC2 Auto Scaling, IAM-based Session Manager access, security-group isolation and automated NGINX bootstrapping. Managed configuration through variables and outputs and documented validation, self-healing and teardown procedures. 
 
 ## Architecture
 
@@ -145,10 +145,6 @@ Use a GitHub personal access token or SSH key; GitHub does not accept account pa
 - Store the application artifact in S3/ECR and deploy it through CI/CD.
 - Add CloudWatch alarms, centralized logs, AWS WAF and automated Terraform checks.
 - Pin provider versions through the committed dependency lock file after initialization.
-
-## Resume description
-
-**AWS Infrastructure Automation with Terraform** — Designed and provisioned a highly available AWS web application across two Availability Zones using reusable Terraform configuration. Implemented VPC networking, public/private subnets, ALB health checks, EC2 Auto Scaling, IAM-based Session Manager access, security-group isolation and automated NGINX bootstrapping. Managed configuration through variables and outputs and documented validation, self-healing and teardown procedures.
 
 ## Cost note
 
